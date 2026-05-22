@@ -1,0 +1,6 @@
+*.log
+*.env
+config.yml
+*.secret
+*.pem
+*.key
